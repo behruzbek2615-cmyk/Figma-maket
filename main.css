@@ -1,0 +1,472 @@
+            /* Web-sayt qurishni boshlash */
+
+    /* Unversial class             */
+
+
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+} 
+
+
+        /* Web-sayt font o'zgartirish  */
+
+@font-face {
+    font-family:seo-display;
+    src: url(./sf-pro-display/SFPRODISPLAYMEDIUM.OTF);
+}
+
+
+@font-face {
+    font-family:nunito-sans;
+    src: url(./Nunito_Sans/NunitoSans-VariableFont_YTLC\,opsz\,wdth\,wght.ttf);
+}
+
+
+@font-face {
+    font-family:Poppins;
+    src: url(./Poppins/Poppins-Light.ttf);
+}
+
+
+@font-face {
+    font-family:Montserrat;
+    src: url(./Montserrat/Montserrat-VariableFont_wght.ttf);
+}
+
+
+@font-face {
+    font-family: nunito;
+    src: url(./Nunito_Sans/NunitoSans-VariableFont_YTLC\,opsz\,wdth\,wght.ttf);
+}
+
+
+
+        /* Container ga style berish             */
+
+.container{
+    width: 1440px;
+    height: 5620px;
+    margin:auto;
+    background: rgba(255, 255, 255, 1);
+    /* border:solid red 1px; */
+}        
+
+
+
+        /*  1-bo'lim Header qismga style berish */
+
+
+        
+
+
+header{
+    width:100%;
+    height: auto;
+    padding:71px 124px 0 100px;
+    display:flex;
+    justify-content:left;
+} 
+
+
+
+header ul{
+    width:80%;
+    display: flex;
+    list-style: none;
+    justify-content:center;
+    gap: calc(100px);
+    padding-top: 10px;
+    
+    
+}
+
+
+
+        /* Font style berish */
+header h1{
+    font-size:40px;
+    font-weight:900;
+    font-family:seo-display;
+}
+
+.font{
+    font-family:nunito-sans;
+    font-weight: 400;
+    font-size: 19px;
+}
+
+
+        /* Icons style berish */
+
+.icons{
+    width: 120px;
+    height: auto;
+    display: flex;
+    gap: calc(50px);
+    padding-top:10px;
+}
+
+
+
+        /* Web-saytning 1-section bo'limini tayyorlash */
+
+
+
+.section-bir{
+    width:100%;
+    height: auto;
+    display: flex;
+}      
+
+.location-bir{
+    display:flex;
+    justify-content:space-around;
+    
+}
+
+.junior h3{
+    font-family: Poppins;
+    font-weight: 700;
+    font-size: 20px;
+    margin: 250px 0 0 100px;
+    color:rgba(247, 81, 92, 1);
+
+}
+
+
+.junior h1{
+    width: 650px;
+    margin:50px 0 0 100px;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 55px;
+
+}
+
+.section-b{
+    width: 207px;
+    height: 68px;
+    margin:100px 100px;
+    border:none;
+    background:  rgba(247, 81, 92, 1);
+    color:rgba(255, 255, 255, 1);
+}
+.section-b2{
+    width:58px;
+    height:58px;
+    border-radius: 50%;
+    border:none;
+    background: rgb(244, 239, 239);
+
+}
+
+.middle{
+    width: 465px;
+    height: 698px;
+    margin:100px 10px;
+}
+
+
+
+
+            /* WEb-saytning 2-section qismini tayyorlash */
+
+
+
+.section-2{
+    width: 100%;
+    height: auto;
+    display:flex;
+    gap: calc(100px);
+    justify-content: center;
+    margin-top:100px;
+}            
+
+
+.about1{
+    width:483px;
+    height: 723px;
+    margin-right: 70px;
+    
+}
+
+
+.about2{
+    width:518px;
+    height: auto;
+  
+}
+
+
+
+.about2 h1{
+    font-size:60px;
+    font-weight:700;
+    font-family: Montserrat;
+    margin-top: 50px;
+
+}
+
+
+.about2 h2{
+    font-family:Montserrat;
+    font-weight: 700;
+    font-size: 100px;
+    line-height: 200px;
+   
+}
+
+
+.about2 p{
+    font-family: nunito;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 50px;
+    color:rgba(40, 42, 48, 0.5)
+}
+
+
+.about2 button{
+    width: 230px;
+    height: 78px;
+    background: rgba(247, 81, 92, 1);
+    border:none;
+    color:rgba(255, 255, 255, 1);
+    font-size: 16px;
+    font-family:Montserrat;
+    margin-top: 50px;
+}
+
+
+    /* Web-saytning 3-section qismini tayyorlash */
+
+
+
+.section-3{
+    width: 100%;
+    height: auto;
+    margin-top: 200px;
+    /* border:solid black 2px; */
+}
+
+.section-h1{
+    font-size: 40px;
+    font-weight: 600;
+    font-family:Montserrat;
+    margin-left:100px
+}
+.section-p{
+    font-size: 100px;
+    font-weight: 700;
+    font-family:Montserrat;
+     margin-left:100px
+
+
+   
+}
+
+.box{
+    background-image:url(./image/section-3img.png);
+    width: 1009px;
+    height: 577px;
+    margin:80px 200px;
+    display: flex;
+    align-items: center;
+}
+
+
+.circle{
+    width: 51px;
+    height: 51px;
+    background:rgb(237, 237, 235);
+    font-size: 30px;
+    color:red;
+    border-radius: 50%;
+    padding:10px 18px;
+}
+
+
+
+
+.box-1{
+    width: 900px;
+    height: 150px;
+    background:rgba(255, 255, 255, 1);
+    margin:0 0 200px 0;
+
+
+}
+
+.box-2{
+    width: 900px;
+    height:150px;
+    background: rgba(255, 255, 255, 1);
+    margin:550px 0 0 100px;
+
+
+}
+.box-3{
+    width:900px;
+    height: 150px;
+    background:rgba(255, 255, 255, 1);
+    margin:0 50px 500px 0 ;
+}
+
+
+.box h1{
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 40px;
+}
+
+
+.box p{
+    font-family: nunito;
+    font-weight: 400;
+    font-size: 14px;
+    color:rgba(40, 42, 48, 0.4);
+
+
+}
+
+
+
+
+
+
+
+        /* Web-saytning section-4qismini tayyorlash */
+
+
+.section-4{
+    width: 100%;
+    height: auto;
+}
+
+#section-h1{
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 40px;
+}
+
+
+#section-h2{
+    font-weight: 700;
+    font-size: 100px;
+    font-family: Montserrat;
+    color:rgb(255, 255, 255);
+    text-shadow: 5px 5px 10px red;
+}
+
+
+.product-icons{
+    display:flex;
+    gap: 30px;
+    margin:200px 100px 0 0 ; 
+}
+
+
+.product-senior{
+    display: flex;
+    justify-content:space-between;
+    margin-top:30px;
+}
+
+
+
+.product2{
+    display: flex;
+    justify-content: left;
+}
+
+.product2 h2{
+     font-weight: 700;
+     font-size: 22px;
+     font-family:Montserrat ;
+     text-align: center;
+}
+
+
+.product2 p{
+    text-align: center;
+    line-height: 50px;
+    font-weight: 400px;
+    font-size: 22px;
+    color:rgba(40, 42, 48, 0.3);
+}
+
+
+
+            /* Web saytning section 5-qismini tayyorlash */
+
+
+.section-5{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    gap: calc(200px);
+    margin-top: 300px;
+}    
+
+
+.section-h01{
+    font-size: 100px;
+    font-weight: 700;
+    font-family: Montserrat;
+    line-height: 200px;
+    color:rgb(255, 255, 255);
+    text-shadow: 5px 5px 100px black;
+}
+
+.section-h02{
+    font-size: 100px;
+    font-weight: 700;
+    font-family: Montserrat;
+}
+
+.section-5 button{
+    width: 240px;
+    height: 90px;
+    margin-top: 100px;
+    background:rgba(247, 81, 92, 1);
+    color:rgba(255, 237, 237, 1);
+    border:none;
+    font-size: 26px;
+    font-weight: 600;
+
+}
+
+
+        /* Web-saytning oxirgi qismi footer ni tayyorlash */
+
+
+
+
+footer{
+    width: 100%;
+    height: auto;
+}
+
+.line{
+    width: 100%;
+    padding-top: 2px;
+    background:black;
+    margin:700px 0 0 0 ;
+}
+
+
+.footer-div{
+    display: flex;
+    gap: calc(200px);
+    margin:150px 0 0 150px ;
+}
+
+.footer-div 
+
+
+
